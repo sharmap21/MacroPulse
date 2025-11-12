@@ -1,0 +1,29 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments & secrets
+venv/
+env/
+*.env
+
+# macOS system files
+.DS_Store
+
+# Data
+dataset/raw/*                 # ignore heavy/raw source files
+# keep processed CSVs needed for Power BI & notebooks
+# dataset/processed/*.xlsx    # uncomment to ignore Excel if large
+
+# Outputs (keep only figures)
+outputs/*
+!outputs/figures/
+!outputs/figures/*.png
+
+# Power BI cache (not needed)
+*.pbixDataStorage
+*.pbitDataStorage

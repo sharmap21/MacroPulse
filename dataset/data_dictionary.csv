@@ -1,0 +1,48 @@
+Column_Name,Description,Type
+year,Year of observation (2020-2025),Integer
+countryname,Country name,String
+iso3c,ISO 3-character country code,String
+rGDP,"Real GDP (constant prices, local currency)",Float
+nGDP,"Nominal GDP (current prices, local currency)",Float
+nGDP_USD,Nominal GDP in USD billions,Float
+infl,Inflation rate (%),Float
+CPI,Consumer Price Index,Float
+deflator,GDP deflator,Float
+unemp,Unemployment rate (%),Float
+CA,Current Account balance,Float
+CA_GDP,Current Account as % of GDP,Float
+exports,Exports of goods and services,Float
+imports,Imports of goods and services,Float
+govexp,Government expenditure,Float
+govrev,Government revenue,Float
+govtax,Government tax revenue,Float
+M0,Money supply M0,Float
+M1,Money supply M1,Float
+M2,Money supply M2,Float
+M3,Money supply M3,Float
+pop,Population in millions,Float
+continent,Continent classification,String
+region,UN Regional classification,String
+income_level,Income level (World Bank classification),String
+development_status,Development status (Developed/Emerging/Developing),String
+gdp_per_capita,GDP per capita (current USD),Float
+gdp_growth_rate,Year-over-year GDP growth rate (%),Float
+real_gdp_per_capita,Real GDP per capita (local currency),Float
+gdp_per_capita_growth,Year-over-year GDP per capita growth (%),Float
+cpi_change,Year-over-year CPI change (%),Float
+inflation_adjusted_gdp,Inflation-adjusted GDP (base year 2020),Float
+cumulative_inflation,Cumulative inflation since 2020 (%),Float
+unemp_change,Year-over-year unemployment change (percentage points),Float
+unemp_pct_change,Year-over-year unemployment % change,Float
+trade_balance,Trade balance (exports - imports),Float
+trade_balance_gdp_ratio,Trade balance as % of GDP,Float
+export_import_ratio,Export to import ratio,Float
+trade_openness,Trade openness: (exports + imports) / GDP,Float
+fiscal_balance,Fiscal balance (revenue - expenditure),Float
+fiscal_balance_gdp_ratio,Fiscal balance as % of GDP,Float
+gov_spending_gdp_ratio,Government spending as % of GDP,Float
+gov_revenue_gdp_ratio,Government revenue as % of GDP,Float
+tax_gdp_ratio,Tax revenue as % of GDP,Float
+gdp_recovery_rate,GDP recovery rate relative to 2020 baseline (%),Float
+unemp_change_from_2020,Unemployment change from 2020 baseline (percentage points),Float
+years_from_2020,Years elapsed since 2020,Integer

@@ -1,0 +1,30 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment folders
+venv/
+env/
+*.env
+
+# macOS files
+.DS_Store
+
+# Large or temp data
+dataset/raw/*
+dataset/processed/*.xlsx
+dataset/processed/*.csv
+
+# Outputs (keep only figures)
+outputs/*
+!outputs/figures/
+!outputs/figures/*.png
+
+# Power BI cache
+*.pbixDataStorage
+*.pbitDataStorage
+
